@@ -48,7 +48,7 @@ Capacity                                                    =  100.6 [%]
 
 
 
-> sudo apt-get install acpi-call-dkms
+> sudo apt install acpi-call-dkms
 
 > sudo tlp start
 ```

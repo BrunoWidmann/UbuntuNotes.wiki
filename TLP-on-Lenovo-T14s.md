@@ -61,6 +61,8 @@ TLP started in AC mode (auto).
 
 > sudo cp 00-template.conf 01-battery.conf
 
+Das File sollte folgendermassen ausschauen:
+
 ```
 # 01-battery.conf
 # Battery charge thresholds (ThinkPad only).
@@ -79,7 +81,7 @@ Nun noch folgende Befehle ausführen:
 
 > echo 85 | sudo tee /sys/class/power_supply/BAT0/charge_stop_threshold
 
-Hat alles funktioniert dann schaut entlädt man die Batterie einmal unter die 85%. Nun sollte die Ausgabe von `sudo tlp-stat -b` wenn das Notebook am Strom hängt, folgendermassen ausschauen:
+Hat alles funktioniert dann entlädt man die Batterie einmal unter die 85%. Nun sollte die Ausgabe von `sudo tlp-stat -b`, wenn das Notebook am Strom hängt, folgendermassen ausschauen:
 
 ```
 --- TLP 1.3.1 --------------------------------------------

@@ -5,5 +5,6 @@ Welcome to the UbuntuNotes wiki!
 
 ## plocate
 > sudo apt install plocate
+
 > sudo systemctl start plocate-updatedb.service
 
